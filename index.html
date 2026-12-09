@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f5f1">
+  <meta name="description" content="ShopNova — a modern destination for timeless fashion, curated essentials and everyday luxury.">
+  <title>ShopNova — Modern Essentials</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<div class="cursor-glow" id="cursorGlow"></div>
+<body>
+
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-brand">SHOPNOVA<span>.</span></div>
+    <div class="loader-line"><span></span></div>
+  </div>
+
+  <div class="announcement">
+    Complimentary shipping on orders over $100
+  </div>
+
+  <header class="site-header" id="mainHeader">
+    <button class="icon-btn menu-toggle" id="mobileMenuBtn" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+
+    <nav class="desktop-nav">
+      <a href="#collections">Collections</a>
+      <a href="#new-arrivals">New arrivals</a>
+      <a href="#story">Our story</a>
+    </nav>
+
+    <a href="#" class="brand">SHOPNOVA<span>.</span></a>
+
+    <div class="header-actions">
+      <button class="icon-btn search-toggle" id="searchToggle" aria-label="Search">
+        <svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+      </button>
+      <button class="icon-btn wishlist-toggle" aria-label="Wishlist">
+        <svg viewBox="0 0 24 24"><path d="M20.8 8.8c0 5.2-8.8 10.2-8.8 10.2S3.2 14 3.2 8.8A4.7 4.7 0 0 1 12 6.4a4.7 4.7 0 0 1 8.8 2.4Z"/></svg>
+        <span class="wishlist-count">0</span>
+      </button>
+      <button class="icon-btn cart-toggle" aria-label="Shopping bag">
+        <svg viewBox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+        <span class="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mainNav">
+    <a href="#collections">Collections</a>
+    <a href="#new-arrivals">New arrivals</a>
+    <a href="#story">Our story</a>
+    <a href="#newsletter">Newsletter</a>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=2200&q=90" alt="Fashion collection">
+      </div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <span class="eyebrow hero-eyebrow">THE NEW STANDARD</span>
+        <h1>Less, but<br><em>better.</em></h1>
+        <p>Thoughtfully selected pieces for a life well lived.</p>
+        <a class="button button-light" href="#new-arrivals">Explore collection <span>↗</span></a>
+      </div>
+      <div class="hero-index">01 — 04</div>
+      <div class="hero-bottom">A NEW PERSPECTIVE ON EVERYDAY STYLE</div>
+    </section>
+
+    <section class="intro section-pad reveal">
+      <span class="eyebrow">THE SHOPNOVA EDIT</span>
+      <h2>Designed for today.<br><em>Made to last.</em></h2>
+      <p>Discover considered essentials, timeless silhouettes and details that make all the difference.</p>
+    </section>
+
+    <section class="collections section-pad" id="collections">
+      <div class="section-heading reveal">
+        <div>
+          <span class="eyebrow">CURATED FOR YOU</span>
+          <h2>Explore collections</h2>
+        </div>
+        <a class="text-link" href="#new-arrivals">Shop everything ↗</a>
+      </div>
+
+      <div class="collection-grid">
+        <a class="collection-card reveal" href="#new-arrivals" data-collection="clothing">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85" alt="Clothing collection">
+          <span class="collection-number">01 / COLLECTION</span>
+          <div><h3>Clothing</h3><span>Explore ↗</span></div>
+        </a>
+        <a class="collection-card reveal" href="#new-arrivals" data-collection="accessories">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1000&q=85" alt="Accessories collection">
+          <span class="collection-number">02 / COLLECTION</span>
+          <div><h3>Accessories</h3><span>Explore ↗</span></div>
+        </a>
+        <a class="collection-card reveal" href="#new-arrivals" data-collection="lifestyle">
+          <img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1000&q=85" alt="Lifestyle collection">
+          <span class="collection-number">03 / COLLECTION</span>
+          <div><h3>Lifestyle</h3><span>Explore ↗</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="products-section section-pad" id="new-arrivals">
+      <div class="section-heading reveal">
+        <div>
+          <span class="eyebrow">JUST LANDED</span>
+          <h2>New arrivals</h2>
+        </div>
+        <div class="filter-list" id="productFilters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="clothing">Clothing</button>
+          <button class="filter-btn" data-filter="accessories">Accessories</button>
+          <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+
+        <article class="product-card reveal" data-product-id="101" data-category="clothing" data-name="Essential Linen Shirt" data-price="68" data-image="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=900&q=85">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=900&q=85" alt="Essential Linen Shirt">
+            <span class="product-tag">BESTSELLER</span>
+            <button class="product-wishlist" aria-label="Add to wishlist">♡</button>
+            <button class="quick-add" data-add-to-cart>Add to bag <span>+</span></button>
+          </div>
+          <div class="product-info"><div><h3>Essential Linen Shirt</h3><p>Natural / Relaxed fit</p></div><strong>$68</strong></div>
+        </article>
+
+        <article class="product-card reveal" data-product-id="102" data-category="accessories" data-name="Everyday Leather Bag" data-price="95" data-image="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=85">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=85" alt="Everyday Leather Bag">
+            <button class="product-wishlist" aria-label="Add to wishlist">♡</button>
+            <button class="quick-add" data-add-to-cart>Add to bag <span>+</span></button>
+          </div>
+          <div class="product-info"><div><h3>Everyday Leather Bag</h3><p>Chocolate / Minimal</p></div><strong>$95</strong></div>
+        </article>
+
+        <article class="product-card reveal" data-product-id="103" data-category="clothing" data-name="Modern Tailored Jacket" data-price="120" data-image="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=85">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=85" alt="Modern Tailored Jacket">
+            <span class="product-tag">NEW</span>
+            <button class="product-wishlist" aria-label="Add to wishlist">♡</button>
+            <button class="quick-add" data-add-to-cart>Add to bag <span>+</span></button>
+          </div>
+          <div class="product-info"><div><h3>Modern Tailored Jacket</h3><p>Stone / Structured</p></div><strong>$120</strong></div>
+        </article>
+
+        <article class="product-card reveal" data-product-id="104" data-category="lifestyle" data-name="Sculptural Home Vase" data-price="42" data-image="https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=900&q=85">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=900&q=85" alt="Sculptural Home Vase">
+            <button class="product-wishlist" aria-label="Add to wishlist">♡</button>
+            <button class="quick-add" data-add-to-cart>Add to bag <span>+</span></button>
+          </div>
+          <div class="product-info"><div><h3>Sculptural Home Vase</h3><p>Ivory / Handmade look</p></div><strong>$42</strong></div>
+        </article>
+
+        <article class="product-card reveal" data-product-id="105" data-category="clothing" data-name="Everyday Cotton Tee" data-price="38" data-image="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85" alt="Everyday Cotton Tee">
+            <button class="product-wishlist" aria-label="Add to wishlist">♡</button>
+            <button class="quick-add" data-add-to-cart>Add to bag <span>+</span></button>
+          </div>
+          <div class="product-info"><div><h3>Everyday Cotton Tee</h3><p>White / Essential</p></div><strong>$38</strong></div>
+        </article>
+
+        <article class="product-card reveal" data-product-id="106" data-category="accessories" data-name="Classic Sunglasses" data-price="55" data-image="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&q=85">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&q=85" alt="Classic Sunglasses">
+            <button class="product-wishlist" aria-label="Add to wishlist">♡</button>
+            <button class="quick-add" data-add-to-cart>Add to bag <span>+</span></button>
+          </div>
+          <div class="product-info"><div><h3>Classic Sunglasses</h3><p>Black / Timeless</p></div><strong>$55</strong></div>
+        </article>
+
+        <article class="product-card reveal" data-product-id="107" data-category="lifestyle" data-name="Ceramic Coffee Set" data-price="64" data-image="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=900&q=85">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=900&q=85" alt="Ceramic Coffee Set">
+            <button class="product-wishlist" aria-label="Add to wishlist">♡</button>
+            <button class="quick-add" data-add-to-cart>Add to bag <span>+</span></button>
+          </div>
+          <div class="product-info"><div><h3>Ceramic Coffee Set</h3><p>Sand / Set of two</p></div><strong>$64</strong></div>
+        </article>
+
+        <article class="product-card reveal" data-product-id="108" data-category="clothing" data-name="Relaxed Knitwear" data-price="82" data-image="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&q=85">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&q=85" alt="Relaxed Knitwear">
+            <button class="product-wishlist" aria-label="Add to wishlist">♡</button>
+            <button class="quick-add" data-add-to-cart>Add to bag <span>+</span></button>
+          </div>
+          <div class="product-info"><div><h3>Relaxed Knitwear</h3><p>Oatmeal / Soft touch</p></div><strong>$82</strong></div>
+        </article>
+
+      </div>
+      <p class="empty-products" id="emptyProducts">No products found.</p>
+    </section>
+
+    <section class="editorial" id="story">
+      <div class="editorial-image reveal">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1400&q=85" alt="ShopNova editorial">
+      </div>
+      <div class="editorial-content reveal">
+        <span class="eyebrow">A DIFFERENT KIND OF STORE</span>
+        <h2>Good design<br>is never <em>loud.</em></h2>
+        <p>We believe the best things are the ones you keep reaching for. ShopNova brings together thoughtful design, everyday comfort and enduring style.</p>
+        <a href="#collections" class="text-link">Discover our approach ↗</a>
+      </div>
+    </section>
+
+    <section class="values section-pad">
+      <div class="value-item reveal"><span>01</span><h3>Thoughtful selection</h3><p>Every detail has a reason. Every piece has a purpose.</p></div>
+      <div class="value-item reveal"><span>02</span><h3>Timeless design</h3><p>Less trend. More pieces worth keeping.</p></div>
+      <div class="value-item reveal"><span>03</span><h3>Everyday quality</h3><p>Considered essentials for your everyday life.</p></div>
+    </section>
+
+    <section class="newsletter section-pad" id="newsletter">
+      <span class="eyebrow">THE NOVA LETTER</span>
+      <h2>A little something<br><em>worth opening.</em></h2>
+      <p>New arrivals, thoughtful edits and occasional notes from us.</p>
+      <form id="newsletterForm" class="newsletter-form">
+        <input type="email" id="newsletterEmail" placeholder="Your email address" required>
+        <button type="submit">Subscribe ↗</button>
+      </form>
+      <small id="newsletterMessage">By subscribing, you agree to receive occasional updates.</small>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a href="#" class="footer-brand">SHOPNOVA<span>.</span></a>
+      <p>Considered essentials.<br>Everyday luxury.</p>
+      <div class="footer-links">
+        <a href="#collections">Collections</a>
+        <a href="#new-arrivals">Shop</a>
+        <a href="#story">Our story</a>
+        <a href="#newsletter">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 SHOPNOVA. ALL RIGHTS RESERVED.</span><span>DESIGNED WITH INTENTION.</span></div>
+  </footer>
+
+  <div class="search-overlay" id="searchOverlay">
+    <button class="overlay-close" id="searchClose" aria-label="Close search">×</button>
+    <div class="search-panel">
+      <span class="eyebrow">WHAT ARE YOU LOOKING FOR?</span>
+      <form id="searchForm">
+        <input type="search" id="searchInput" placeholder="Search products..." autocomplete="off">
+        <button type="submit">↗</button>
+      </form>
+      <p>Try: clothing, accessories, lifestyle</p>
+    </div>
+  </div>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <div><span class="eyebrow">YOUR SELECTION</span><h2>Your bag <span class="cart-count">0</span></h2></div>
+      <button class="cart-close" aria-label="Close cart">×</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty">Your bag is currently empty.</div>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-subtotal"><span>Subtotal</span><strong id="cartTotal">$0.00</strong></div>
+      <p>Shipping and taxes calculated at checkout.</p>
+      <button class="checkout-btn" type="button">Continue to checkout ↗</button>
+    </div>
+  </aside>
+
+  <div class="toast-notification" id="toastNotification"><span id="toastMessage">Added to bag</span></div>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
